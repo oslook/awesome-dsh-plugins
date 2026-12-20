@@ -636,5 +636,5 @@ This list contains **621 repositories** — every public repository.
 | [zimzaza4/dsh-bash-win](https://github.com/zimzaza4/dsh-bash-win) | 0 | JavaScript | 在 Windows 环境中为 DeepSeek Harness 提供 Git Bash 与 WSL2 bash 工具,含 bwrap 沙箱、审批模式、后台任务 |
 | [ZK-Andy/dsh-continual-evolve](https://github.com/ZK-Andy/dsh-continual-evolve) | 0 | TypeScript | Continual self-evolution plugin for DeepSeek Harness: versioned, auditable, rollback-safe harness state refined from session trajectories, with a benchmark-driven validation loop. |
 | [dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill) | 0| TypeScript| Complete reverse-skill pack (85 SKILL.md) as a DeepSeek Harness Cordis plugin: reverse engineering, authorized pentesting and security-research skill router.|
-
+| [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | 0 | JavaScript | BullModel OpenAI & Anthropic multi-model provider (`llm-pi-ai`, `BULLMODEL_API_KEY`) for DeepSeek Harness with live pricing & `$1` budget tools |
 ---
